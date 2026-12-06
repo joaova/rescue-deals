@@ -231,3 +231,30 @@ As versões PPTX e PDF foram atualizadas para 20 slides. Os perfis de cliente e 
 ### 2026-12-06 · Novas capturas do Figma e gráficos em resolução ampliada
 
 O PowerPoint e o PDF receberam 13 novas figuras. Oito gráficos foram renderizados novamente a partir do notebook em 3×, com fontes e marcas calculadas na resolução final. As cinco comparações foram atualizadas com capturas da versão atual do Figma, reunidas em output/sprint3/prototipos/depois_figma. A descrição do produto no cliente e no lojista e os detalhes do estoque foram exportados em 2×. A comparação da descrição mostra a linha recolhida no cliente e o campo de cadastro no lojista. O estado do coração preenchido é uma reconstituição sobre a captura atual. O PDF mantém as 20 páginas e os três links.
+
+
+### Revisão dos slides de contexto, protocolo, hipóteses e encerramento
+
+A apresentação passou a ter 22 slides. O contexto mantém Cliente, Loja e o fluxo. O protocolo registra perfil demográfico nos dois fluxos. O slide de hipóteses indica a variável explicativa e o desfecho de cada teste, com dispositivo e sistema operacional descritos na análise de conclusão. A comparação de horário e data mostra as telas completas com os painéis capturados no Figma sobre a tela de disponibilidade. A seção de discussão foi revisada, e os links de materiais receberam os ícones de Figma e Colab. Os slides finais registram o uso de GPT-6.2 Sol e Antigravity (modelo Neon, modo Orchestrate), fazem referência ao GitHub e ao log e dão passagem à demonstração ao vivo do Figma.
+
+
+### 2026-12-06 — Revisão da análise da H3
+
+A H3 passou a usar a taxa de cliques fora do alvo em cada tarefa como variável explicativa e a presença de comentário negativo (sim/não) como desfecho. A análise anterior foi substituída por correlação de Spearman com permutação bilateral exata e ajuste de Holm para seis testes. As seis tarefas tiveram resultados inconclusivos (menor p ajustado = 0,568). A codificação considera comentários com crítica, dúvida durante a tarefa, obstáculo ou relato de não conclusão.
+
+O notebook sprint_3.ipynb foi atualizado no Colab e no projeto. O slide 4 apresenta a direção da hipótese e o slide 11 traz o critério de codificação, o método e os gráficos atualizados por tarefa. O PNG foi salvo em output/sprint3/analises/cliques_fora_alvo_comentarios.png.
+
+
+### 2026-12-06 — Critérios de codificação nos slides
+
+O slide 11 passou a apresentar o critério de comentário negativo no rodapé, junto do teste da H3. O slide 13 apresenta os critérios qualitativos da nuvem de palavras. Elogio valoriza um aspecto, crítica aponta um problema e sugestão propõe uma melhoria. A legenda da nuvem agrupa críticas e sugestões na mesma cor.
+
+
+### 2026-12-06 — Método de codificação nas notas da apresentação
+
+Os rodapés dos slides 11 e 13 foram padronizados em 14 pt. O slide da nuvem passou a registrar que a codificação foi manual, por tema e pelo contexto das respostas abertas, sem usar notas ou o campo de sentimento do Maze. Críticas e sugestões receberam a mesma classificação para fins de visualização. Temas com menções de elogio e de crítica ou sugestão receberam a cor dourada.
+
+
+### 2026-12-06 — Trechos das respostas abertas do Maze
+
+Um novo slide foi inserido logo após a nuvem de palavras. O slide 14 reúne seis trechos conferidos nos CSVs, três de cada fluxo. No cliente, há uma crítica sobre o mapa e duas menções sobre favoritar, um elogio e uma sugestão. No lojista, há uma crítica ao horário da oferta e elogios ao código de barras e à simplicidade. O PowerPoint e o PDF passaram a ter 23 páginas.
