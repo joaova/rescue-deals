@@ -1,0 +1,25 @@
+Instruções:
+
+    Submetam por esta atividade os slides da apresentação e os eventuais documentos que tenham produzido para o trabalho, incluindo o .fig final (ou um link para um endereço na nuvem onde ele possa ser recuperado) e os scripts ou notebook (pode ser link do Colab) onde fizeram a análise de resultados. Usem .zip para agrupar ou usem gitHub.
+    Coloquem o nome dos membros do grupo no nome do arquivo.
+
+Sugerimos organizar a apresentação da seguinte forma:
+
+    Recapitulação breve da ideia/objetivo (1 slide)
+    Descrição das interfaces e do redesign, com demonstração do protótipo em Figma na sua forma final
+    Avaliação somativa com usuários
+        Hipóteses
+        Variáveis independentes e dependentes do teste
+        Protocolo de teste utilizado
+        Dados coletados de questionários
+        Resultados obtidos e análise estatística quando apropriado
+        Análise dos resultados qualitativos, incluindo a caracterização da população
+    Discussão dos resultados com resumo dos problemas encontrados e o que deu certo e o que não deu certo 
+
+Atenção:
+
+    Uma apresentação com slides (PowerPoint) é o ideal, já que ajuda a organizar as ideias economizando tempo
+    Em caso de dúvidas usem os fóruns do Moodle.
+    Submetam apenas um arquivo por grupo!
+    Considerem realizar os testes com uma população de pelo menos 10 usuários.
+    TODOS GRUPOS: devem submeter a apresentação antes da aula. 
