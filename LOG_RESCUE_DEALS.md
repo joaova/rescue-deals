@@ -209,3 +209,25 @@ Nos questionários finais dos dois fluxos, foram coletados 9 dos 10 itens da esc
 ### 2026-12-06 · Criação do repositório Git rescue-deals
 
 Foi criado o repositório Git local `rescue-deals` reunindo os entregáveis pertinentes do projeto: `LOG_RESCUE_DEALS.md`, `apresentacao_final.pptx.pdf`, `Prototipo_depois.jpg`, `output/` (Sprint 2 e gráficos da Sprint 3), `sprint 3/` (relatórios PDF, CSVs do Maze e instruções), além de uma cópia sincronizada de `sprint_3.ipynb` do Google Drive, `README.md` e `.gitignore`. Os PDFs de aula da disciplina e as pastas ocultas temporárias de construção da Sprint 2 permaneceram fora do repositório, na pasta anterior.
+
+
+### 2026-12-06 · Criação da apresentação da Sprint 3
+
+Foi gerada a apresentação da Sprint 3 em `output/sprint3/Rescue_Deals_Sprint3_Giovani_Gabriel_Joao.pptx` (19 slides em 16:9), juntamente com sua versão exportada em PDF em `output/sprint3/Rescue_Deals_Sprint3_Giovani_Gabriel_Joao.pdf` (19 páginas em alta resolução com os links clicáveis do Figma e do Colab preservados), seguindo a identidade visual da Sprint 2 (barra superior dourada `#DDA63A`, verde-floresta `#0E4B2B`/`#176B3A`, cards suaves `#FFF4D9`/`#E8F3EB`/`#F1F3F1`, fonte Arial e textos curtos) e cobrindo os itens de `sprint 3/instructions_sprint3.txt`: recapitulação da proposta, protocolo e limitações do teste no Maze, hipóteses e variáveis (VI e VD), perfil da amostra e conclusão por dispositivo, resultados quantitativos por tarefa, Análises 1 a 5 (incluindo o SUS adaptado de 9 itens com citação a Lewis & Sauro, 2017), nuvens de palavras por tom, cinco slides de redesign comparando **Antes × Depois** com explicação das alterações, discussão de acertos/problemas e links clicáveis para o protótipo final no Figma e o notebook no Colab. No slide 13 (*Favoritar diretamente na vitrine*), o espaço **Depois** da vitrine com o coração preenchido foi deixado reservado em branco para inserção posterior da captura.
+
+
+### 2026-12-06 · Comparações visuais do redesign nos slides
+
+Foram atualizados os slides 13 a 17 da apresentação da Sprint 3 e o PDF correspondente. As comparações reúnem a vitrine com o coração selecionado, os seletores de horário e calendário, a edição de quantidade, a descrição do produto nos dois fluxos e as mensagens de compra. As versões anteriores vieram do Maze, da Sprint 2 e das capturas já incorporadas na apresentação. O coração preenchido foi reconstituído sobre a vitrine com a camada e a posição do Figma. Na oferta esgotada, a versão anterior é representada pelo trecho do texto registrado. As cinco comparações estão em `output/sprint3/prototipos/comparacoes`.
+
+Os seis rascunhos do ChatGPT foram copiados para a pasta local output/sprint3/prototipos/rascunhos.
+
+
+### 2026-12-06 · Revisão visual da apresentação da Sprint 3
+
+As versões PPTX e PDF foram atualizadas para 20 slides. Os perfis de cliente e lojista ganharam slides próprios, os gráficos inferenciais e de SUS receberam mais espaço, e a conclusão por dispositivo foi consolidada em uma comparação por fluxo. As telas de antes foram exportadas do Figma com a versão anterior ao redesign ativa, sem os mapas de toque do Maze, e gravadas em output/sprint3/prototipos/antes_figma. As cinco galerias foram substituídas, incluindo a captura da mensagem original de oferta esgotada. As telas posteriores foram reaproveitadas da revisão anterior, e o estado de favorito continua identificado como reconstituição. O PDF foi renderizado a 288 dpi e mantém os links do slide final.
+
+
+### 2026-12-06 · Novas capturas do Figma e gráficos em resolução ampliada
+
+O PowerPoint e o PDF receberam 13 novas figuras. Oito gráficos foram renderizados novamente a partir do notebook em 3×, com fontes e marcas calculadas na resolução final. As cinco comparações foram atualizadas com capturas da versão atual do Figma, reunidas em output/sprint3/prototipos/depois_figma. A descrição do produto no cliente e no lojista e os detalhes do estoque foram exportados em 2×. A comparação da descrição mostra a linha recolhida no cliente e o campo de cadastro no lojista. O estado do coração preenchido é uma reconstituição sobre a captura atual. O PDF mantém as 20 páginas e os três links.
