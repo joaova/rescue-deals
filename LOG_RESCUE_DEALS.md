@@ -258,3 +258,73 @@ Os rodapés dos slides 11 e 13 foram padronizados em 14 pt. O slide da nuvem pas
 ### 2026-12-06 — Trechos das respostas abertas do Maze
 
 Um novo slide foi inserido logo após a nuvem de palavras. O slide 14 reúne seis trechos conferidos nos CSVs, três de cada fluxo. No cliente, há uma crítica sobre o mapa e duas menções sobre favoritar, um elogio e uma sugestão. No lojista, há uma crítica ao horário da oferta e elogios ao código de barras e à simplicidade. O PowerPoint e o PDF passaram a ter 23 páginas.
+
+
+### 2026-12-07 — Redesign heurístico a partir das avaliações de Allan e André
+
+A revisão considerou 15 problemas relatados pelos colegas, 7 no fluxo do cliente e 8 no do lojista. A primeira rodada se concentrou nos sete itens de alta prioridade do [contexto do redesign](https://chatgpt.com/library?file_id=libfile_bf7cdcae55d48191ba158d7870f86b4b&account_id=personal).
+
+| Item | Alteração inicial | Limite observado |
+|---|---|---|
+| 1. Restrições nas vitrines | O filtro de leite passou a ocultar iogurte e muçarela nas duas vitrines do Mercado do Bairro (C08 e C16). Foi adicionado um estado de incompatibilidade em Favoritos, depois substituído pelo fluxo de confirmação descrito abaixo. | Leite é o único filtro interativo. A busca livre e os demais alergênicos não foram simulados integralmente. |
+| 2. Endereço e rota | Endereços foram inseridos no checkout, na confirmação e no pedido em andamento. A ação “Ver rota no mapa” abre C26 ou C27. | As rotas são ilustrativas. O endereço do Hortifrúti Bom Preço é fictício e está identificado como exemplo. |
+| 3. Horário da loja | C07 passou a mostrar “Aberto até”. O Hortifrúti Bom Preço ficou com fechamento às 21h, alinhado à janela de retirada. | Usar 21h no Hortifrúti foi uma decisão de design para compatibilizar os horários do protótipo. |
+| 4. Estoque antes do pagamento | C03 e C19 informam a verificação de estoque antes da cobrança. C25 avisa que a oferta esgotou e informa que nenhuma cobrança foi realizada. | O pão usa a variável de estoque do lojista. O esgotamento da banana depende de variável própria e precisa de teste específico. Estoque e pagamento são simulados no Figma. |
+| 5. Confirmação de rótulos | A tela 10c pede confirmação quando o lojista tenta avançar sem rótulos. Com algum rótulo marcado, o fluxo segue para disponibilidade. | As variáveis e os estados visuais da seleção precisam de validação ao limpar e voltar de telas. |
+| 6. Preferências e restrições | O primeiro redesign separou alergias e restrições da opção de orgânicos. A revisão posterior removeu a seção de preferências e simplificou essa tela. | Leite é a opção funcional nesta versão. |
+| 7. Descarte da edição | A tela 09b confirma a saída quando a descrição em edição difere do rascunho. A seta volta diretamente quando a descrição está igual. | A detecção comprovada cobre a descrição. O X conserva a confirmação de saída do cadastro e ainda requer teste de navegação. |
+
+Os itens intermediários e opcionais continuam no backlog: desfazer exclusão do carrinho, ajuda com pedido, destaque do campo em edição, ação de adicionar produto no estado vazio de Minha loja, diferenciação de placeholders, gestão de pedidos e edição do perfil do lojista. A correção de texto na leitura do código de barras já existia antes desta rodada.
+
+### 2026-12-07 — Banner de restrição na vitrine do Mercado do Bairro
+
+A proposta 18 foi apresentada para aprovação. Após a aprovação, C08 e C16 passaram a usar o mesmo banner da tela inicial, com o rótulo “Contém leite” e a ação “Editar”, acima de “Ofertas de hoje”. O banner aparece com a restrição ao leite ativa. A posição da lista com o filtro desativado foi conferida visualmente. [C08](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=67-985) · [C16](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=102-992)
+
+### 2026-12-07 — Arquivo e capturas para comparação
+
+Com autorização, a cópia editável do protótipo antigo foi removida da página de arquivo. Antes da remoção, foram verificados os vínculos de navegação e de componentes a partir da página principal e de Designs novos. A seção antiga ficou com 15 prints das telas alteradas. O print anterior do perfil do cliente elevou o total a 16. As rotas 11 e 12 foram criadas no redesign e aparecem apenas na versão posterior.
+
+Designs novos recebeu as capturas numeradas do estado atualizado. A seção atual tem 18 prints, incluindo o perfil 19 e o diálogo 20, que entrou no lugar do print obsoleto de Favoritos 17. Capturas de estados condicionais foram produzidas em cópias temporárias para preservar as variáveis do protótipo. Os prints são de telas completas de 390 × 844 px, exportados em 2× no Figma. A transferência à pasta do Drive não foi confirmada. [Capturas de antes](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=764-1580) · [Capturas de depois](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=767-1157)
+
+### 2026-12-07 — Simplificação das restrições alimentares
+
+Os dois estados da tela C12 e o acesso pelo perfil passaram a usar “Restrições alimentares”. A seção de preferências e a opção de orgânicos foram removidas. Os quatro rótulos restantes são leite, glúten, nozes e alto em açúcares. A interface informa que somente o filtro de leite está disponível no protótipo. O botão passou a dizer “Salvar restrições”. Foram atualizadas as capturas 01 e 02 e registrado o antes e depois do perfil como tela 19. [Tela de restrições](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=68-1041) · [Perfil atualizado](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=770-945)
+
+### 2026-12-07 — Confirmação de remoção de favoritos com leite
+
+Ao salvar a restrição ao leite, o fluxo confere as variáveis de iogurte e muçarela. Se algum estiver favoritado, C28 abre a confirmação. “Salvar e remover” ativa a restrição, desfavorita apenas os itens com leite e recalcula o estado vazio de Favoritos. “Cancelar” retorna à edição sem gravar mudanças. Sem favorito incompatível, o salvamento segue direto. O aviso anterior de oferta ocultada foi retirado das duas ofertas e sua captura foi substituída pela tela 20. Foi conferida a aparência e simulada a lógica das 64 combinações dos seis favoritos. O teste interativo ponta a ponta continua pendente. [Diálogo C28](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=775-839) · [Captura 20](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=775-888)
+
+### 2026-12-07 — Texto da confirmação de rótulos
+
+A confirmação do lojista agora mostra “Nenhum rótulo adicionado. Deseja continuar?”. Foram preservadas as ações “Continuar” e “Revisar rótulos”. A captura 13 foi substituída pela nova versão. [Captura 13](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=767-1170)
+
+### 2026-12-07 — Acompanhamento do redesign
+
+As próximas alterações de design ou de interação devem ser registradas neste histórico junto com a tela afetada, as capturas atualizadas e a validação realizada ou pendente.
+
+Validações pendentes no modo de apresentação do Figma:
+
+- Ativar e desativar a restrição ao leite nas vitrines e percorrer Favoritos com iogurte, muçarela e produtos compatíveis. Conferir cancelamento, confirmação, corações e estado vazio.
+- Percorrer checkout normal e indisponível de pão e banana. Conferir os endereços, horários e a navegação das rotas ilustrativas.
+- Testar seleção vazia e não vazia de rótulos, limpeza da seleção, retorno e retomada do cadastro.
+- Testar o retorno da edição com e sem alteração de descrição, as duas ações do diálogo de descarte e o X de saída.
+- Conferir os percursos da Sprint 3 usados na avaliação do Maze após o redesign.
+
+
+### 2026-12-07 — Favoritos sincronizados entre a tela inicial e o Mercado do Bairro
+
+Os corações do pão de forma, do iogurte natural e da muçarela fatiada passaram a usar as mesmas ações e variáveis da tela inicial nas duas versões da vitrine do Mercado do Bairro, C08 e C16. Marcar ou desmarcar um produto altera o estado compartilhado com a lista de Favoritos e recalcula o estado vazio. O coração do pão na loja passou a refletir esse estado. Com a restrição ao leite ativa, os controles do iogurte e da muçarela somem com os respectivos cards. A confirmação de remoção de favoritos com leite continua usando as mesmas variáveis.
+
+As capturas 15 e 16 foram atualizadas em Designs novos. Foram conferidos os vínculos dos seis botões, os estados visuais no Figma e 192 combinações na simulação da lógica de alternância. O teste de navegação interativa entre a inicial, a loja e Favoritos permanece pendente. [Capturas atualizadas](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals?node-id=767-1157)
+
+
+### 2026-12-07 — Exemplos do redesign heurístico nos slides da Sprint 3
+
+Foram inseridos quatro slides após o slide 19, com uma abertura que apresenta o bloco como seleção de exemplos dos sete problemas priorizados. Os slides 20 a 23 mostram restrições alimentares na vitrine, favoritos sincronizados e confirmação de remoção, verificação de estoque antes do pagamento e confirmações no fluxo do lojista. Foram usadas 14 capturas individuais do Figma. No exemplo de favoritos, o iogurte marcado foi capturado em cópias temporárias da inicial e do Mercado do Bairro.
+
+A discussão passou ao slide 24 e inclui os problemas tratados após o Maze e a avaliação heurística, as limitações do estudo e as pendências do protótipo. O PowerPoint e o PDF passaram a ter 27 slides. Foi conferida a leitura no LibreOffice Impress, a sequência dos slides e a preservação dos links do PDF.
+
+
+### 2026-12-07 — Discussão reorganizada e slide de ideias em aberto
+
+O slide 24 passou a apresentar os achados positivos do Maze, as limitações da avaliação e os problemas tratados no redesign, nessa ordem. O slide 25 reúne cinco propostas para evoluir o protótipo: desfazer remoção do carrinho, ajuda no pedido, ações e mudanças de status no painel do lojista, expansão dos filtros alimentares e fluxo de pedido por delivery, do endereço ao acompanhamento. O PowerPoint e o PDF passaram a ter 28 slides.
