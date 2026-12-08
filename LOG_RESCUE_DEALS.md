@@ -328,3 +328,8 @@ A discussão passou ao slide 24 e inclui os problemas tratados após o Maze e a 
 ### 2026-12-07 — Discussão reorganizada e slide de ideias em aberto
 
 O slide 24 passou a apresentar os achados positivos do Maze, as limitações da avaliação e os problemas tratados no redesign, nessa ordem. O slide 25 reúne cinco propostas para evoluir o protótipo: desfazer remoção do carrinho, ajuda no pedido, ações e mudanças de status no painel do lojista, expansão dos filtros alimentares e fluxo de pedido por delivery, do endereço ao acompanhamento. O PowerPoint e o PDF passaram a ter 28 slides.
+
+
+### 2026-12-07 — Caracterização da amostra e conclusão das hipóteses
+
+O slide 05 caracteriza em texto os participantes dos dois fluxos, com total de sessões consentidas e concluídas, faixa etária, frequência de compra online no cliente, vínculo com estabelecimentos alimentícios no lojista e sobreposição de participantes. Os gráficos de perfil seguem na apresentação. O slide 13 sintetiza H1 e H3 como inconclusivas e destaca a evidência de H2 em Configurar alergias. A apresentação passou a ter 30 slides, conferidos no LibreOffice Impress, com os links preservados no PDF.
