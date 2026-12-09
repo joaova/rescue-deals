@@ -9,6 +9,9 @@ Projeto da disciplina de Interação Humano-Computador voltado à redução do d
 - [Design no Figma](https://www.figma.com/design/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals-%C2%B7-IHC?node-id=0-1)
 - [Protótipo interativo no Figma](https://www.figma.com/proto/1eLjbWu4SAJav2RtQatyvl/Rescue-Deals-%C2%B7-IHC?node-id=0-1)
 - [Notebook no Google Colab (`sprint_3.ipynb`)](https://colab.research.google.com/drive/1LMpIdR1oAcpaoyuURQAkLmX3-GYtwet6)
+- Preview do Maze:
+- Cliente: https://app.maze.co/maze-preview/mazes/32502695
+- Lojista: https://app.maze.co/maze-preview/mazes/32441304
 
 ## Estrutura do repositório
 
